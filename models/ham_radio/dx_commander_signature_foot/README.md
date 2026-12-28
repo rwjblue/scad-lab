@@ -1,5 +1,7 @@
 # DX Commander Signature 12.4 mast foot
 
+![Printed foot aligned with the cap, seated in cutaway, and on its own](assembly.jpg)
+
 Open [the model](dx_commander_signature_foot.scad) in OpenSCAD 2021.01 or later.
 Choose `part` in the Customizer, render with F6 and export one STL at a time.
 Dimensions are in millimeters. The stock screw cap stays on with its rubber bung removed.
