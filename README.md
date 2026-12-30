@@ -48,6 +48,8 @@ batch-generate STLs if desired.
   BNC shelf, M3 wire terminals, and internal root reinforcement
   ([Printables](https://www.printables.com/model/1838086-bnc-dipole-center))
 - `models/ham_radio/dx_commander_element_label/` - element label tags
+- `models/ham_radio/dx_commander_signature_foot/` - Signature 12.4 mast fit gauges and two
+  parametric foot prototypes ([fit guide](models/ham_radio/dx_commander_signature_foot/README.md))
 - `models/ham_radio/dx_commander_hitch_base_puck/` - soft bottom puck for
   protecting a DX Commander Expedition mast base in a hitch-mounted holder
 - `models/ham_radio/dx_commander_hitch_sleeve/` - sleeve adapter for a
